@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<!-- gold-exempt: client-branded motion-site deliverable -->
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VOYEN — Workdays, lunch, everything in between.</title>
+  <meta name="description" content="Where luxury meets purpose and functionality. Structured leather Work Bags in 14-inch and 15.6-inch with a rear insulated lunch base. Made in Egypt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..600;1,9..40,300..400&family=Tajawal:wght@300;400;500;700&display=swap">
+  <link rel="stylesheet" href="./assets/motion-site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#hero" data-en="Skip to content" data-ar="تخطي إلى المحتوى">Skip to content</a>
+
+  <!-- Subtle architectural film grain & vertical guide hairlines -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="arch-guides" aria-hidden="true"><span></span><span></span></div>
+
+  <!-- Floating Liquid-Glass Navigation (zero thick top bar) -->
+  <header class="nav-shell" id="site-nav">
+    <a class="nav-brand" href="#hero" aria-label="Voyen Home">
+      <img class="brand-logo brand-logo--light" src="./assets/media/voyen-logo-light.png" alt="Voyen" width="102" height="32">
+      <img class="brand-logo brand-logo--dark" src="./assets/media/voyen-logo-dark.png" alt="Voyen" width="102" height="32">
+    </a>
+
+    <nav class="nav-pill liquid-glass" aria-label="Primary">
+      <a href="#manifesto" data-en="Philosophy" data-ar="الفلسفة">Philosophy</a>
+      <a href="#cinema" data-en="Inside the Bag" data-ar="جوه الشنطة">Inside the Bag</a>
+      <a href="#collection" data-en="Collection" data-ar="المجموعة">Collection</a>
+      <a href="#specs" data-en="14&quot; &amp; 15.6&quot;" data-ar="14 و 15.6 بوصة">14&quot; &amp; 15.6&quot;</a>
+      <a href="#egypt" data-en="Egypt COD" data-ar="الشحن والضمان">Egypt COD</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button type="button" class="nav-chip liquid-glass" id="lang-toggle" aria-label="Switch language">عربي / EN</button>
+      <button type="button" class="nav-chip liquid-glass" id="bag-open" aria-label="Open bag">
+        <span data-en="Bag" data-ar="السلة">Bag</span>
+        <span class="mono-count">(<span id="bag-count">0</span>)</span>
+      </button>
+      <a class="nav-cta" href="#collection">
+        <span data-en="Shop · EGP 1,700" data-ar="تسوّقي · 1,700 ج.م">Shop · EGP 1,700</span>
+        <span class="arrow-disc" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" data-ms-section data-ms-preset="cinematic-video-editorial" data-ms-recipe="orvante-agency">
+
+    <!-- 01 · FULL-BLEED CINEMA HERO (100svh · zero boxes · real video + 124px serif) -->
+    <section class="hero" id="hero" aria-label="Voyen Work Bag Hero">
+      <div class="hero-media">
+        <img
+          class="hero-still hero-still--desktop is-ready"
+          src="./assets/media/voyen-hero-desktop.jpg"
+          alt="Voyen Burgundy leather Work Bag on sunlit travertine beside a laptop"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+          loading="eager"
+        >
+        <img
+          class="hero-still hero-still--mobile is-ready"
+          src="./assets/media/voyen-hero-mobile.jpg"
+          alt="Woman in cream linen blazer carrying the Voyen Burgundy Work Bag"
+          width="700"
+          height="900"
+          fetchpriority="high"
+          loading="eager"
+        >
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-frame">
+        <div class="hero-top-meta">
+          <span class="mono-kicker" data-en="CAIRO · ALEXANDRIA · MADE IN EGYPT" data-ar="القاهرة · الإسكندرية · صناعة مصرية">CAIRO · ALEXANDRIA · MADE IN EGYPT</span>
+          <span class="mono-kicker" data-en="FLAT EGP 100 COD · 2–5 WORKING DAYS" data-ar="شحن 100 ج.م لكل مصر · الدفع عند الاستلام">FLAT EGP 100 COD · 2–5 WORKING DAYS</span>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-copy">
+            <p class="hero-eyebrow mono-kicker" data-hero-in style="--d:80ms">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              <span data-en="01 — THE WORK BAG · 14&quot; &amp; 15.6&quot; · EGP 1,700" data-ar="01 — شنطة العمل · مقاس 14 و 15.6 بوصة · 1,700 ج.م">01 — THE WORK BAG · 14&quot; &amp; 15.6&quot; · EGP 1,700</span>
+            </p>
+            <h1 class="hero-title" data-hero-in style="--d:180ms">
+              <span class="line-clip"><span class="line-inner" data-en="Workdays, lunch," data-ar="الشغل، الغداء،">Workdays, lunch,</span></span>
+              <span class="line-clip"><span class="line-inner" data-en-html="<em>everything</em> in between." data-ar-html="و<em>يومك بالكامل</em> في شنطة."><em>everything</em> in between.</span></span>
+            </h1>
+            <p class="hero-sub" data-hero-in style="--d:300ms" data-en="Structured water-resistant leather at 0.6 kg. A padded 14&quot; or 15.6&quot; laptop sleeve paired with a separate rear insulated lunch base." data-ar="جلد عملي مقاوم للماء بوزن 0.6 كجم فقط. جيب لابتوب مبطن 14 أو 15.6 بوصة مع قاعدة طعام حرارية مستقلة بالخلف.">Structured water-resistant leather at 0.6 kg. A padded 14&quot; or 15.6&quot; laptop sleeve paired with a separate rear insulated lunch base.</p>
+            <div class="hero-cta-row" data-hero-in style="--d:400ms">
+              <a class="btn-halo" href="#collection">
+                <span data-en="Explore Work Bags — EGP 1,700" data-ar="استعرضي شنط العمل — 1,700 ج.م">Explore Work Bags — EGP 1,700</span>
+                <span class="arrow-disc arrow-disc--dark" aria-hidden="true">↗</span>
+              </a>
+              <button type="button" class="btn-glass liquid-glass" id="open-film">
+                <span class="play-dot" aria-hidden="true">▶</span>
+                <span data-en="Watch the Film" data-ar="شاهدي الفيلم">Watch the Film</span>
+              </button>
+            </div>
+          </div>
+
+          <button type="button" class="hero-reel-preview liquid-glass" id="hero-reel-trigger" data-hero-in style="--d:480ms" aria-label="Play Work Bag inside film">
+            <video
+              src="./assets/media/voyen-reel-lunch-base.mp4"
+              poster="./assets/media/voyen-lunch-base.jpg"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              data-ms-autoplay
+              aria-hidden="true"
+            ></video>
+            <span class="reel-badge">
+              <span class="mono-kicker" data-en="INSIDE FILM" data-ar="جوه الشنطة">INSIDE FILM</span>
+              <span class="reel-play-icon" aria-hidden="true">↗</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · SCROLL-LINKED WORD-FILL MANIFESTO (Orvante technique on pure obsidian) -->
+    <section class="manifesto" id="manifesto" aria-label="Voyen philosophy">
+      <div class="shell-wide">
+        <p class="mono-kicker section-idx" data-reveal>[ 02 ] <span data-en="THE ARCHITECTURE" data-ar="التصميم">THE ARCHITECTURE</span></p>
+        <p class="manifesto-text" id="manifesto-text"
+           data-en="Most work bags force a compromise — laptop or lunch, structure or weight. Voyen carries up to a 15.6&quot; laptop, seals meals inside a separate rear thermal base, and weighs 0.6 kg. Crafted in Egypt for real workdays."
+           data-ar="معظم شنط الشغل بتجبرك تختاري بين اللابتوب أو الأكل، بين الشكل المتماسك أو الوزن الخفيف. فوين بتشيل لابتوب لحد 15.6 بوصة، وتفصل وجبتك في قاعدة حرارية خلفية مستقلة، بوزن 0.6 كجم فقط. صناعة مصرية ليومك الحقيقي.">
+          Most work bags force a compromise — laptop or lunch, structure or weight. Voyen carries up to a 15.6&quot; laptop, seals meals inside a separate rear thermal base, and weighs 0.6 kg. Crafted in Egypt for real workdays.
+        </p>
+
+        <div class="hairline-stats" data-reveal>
+          <div class="stat-cell">
+            <span class="stat-num">0.6<em>kg</em></span>
+            <span class="mono-kicker" data-en="FEATHERWEIGHT STRUCTURED LEATHER" data-ar="خامة متماسكة بوزن خفيف">FEATHERWEIGHT STRUCTURED LEATHER</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-num">30×12×8</span>
+            <span class="mono-kicker" data-en="REAR INSULATED LUNCH BASE (CM)" data-ar="قاعدة طعام حرارية خلفية (سم)">REAR INSULATED LUNCH BASE (CM)</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-num">1,700<em>EGP</em></span>
+            <span class="mono-kicker" data-en="MATCHING POUCH, STRAP &amp; DUST BAG INCLUDED" data-ar="شامل البورتفيه والحزام وكيس الحفظ">MATCHING POUCH, STRAP &amp; DUST BAG INCLUDED</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · STICKY 3-CHAPTER VERTICAL CINEMA STAGE (ALL 3 REAL VOYEN 9:16 REELS) -->
+    <section class="cinema-stage" id="cinema" aria-label="Inside the Voyen Work Bag">
+      <div class="shell-wide cinema-grid">
+        <div class="cinema-chapters">
+          <p class="mono-kicker section-idx" data-reveal>[ 03 ] <span data-en="INSIDE THE WORK BAG · REAL FOOTAGE" data-ar="جوه الشنطة · تصوير حقيقي">INSIDE THE WORK BAG · REAL FOOTAGE</span></p>
+
+          <article class="chapter is-active" data-chapter="0" tabindex="0">
+            <span class="mono-kicker chapter-num">01 / 03</span>
+            <h2 class="chapter-title" data-en-html="<em>Everything</em> fits inside." data-ar-html="<em>كل حاجة</em> بتدخل بنظام."><em>Everything</em> fits inside.</h2>
+            <p class="chapter-body" data-en="Drop in a 14&quot; or 15.6&quot; laptop, charger, hardcover notebook, sunglasses, and the matching zipper pouch without losing its architectural profile." data-ar="لابتوب 14 أو 15.6 بوصة، شاحن، نوت بوك، نظارة، والبورتفيه المطابق بسوستة من غير ما شكل الشنطة يتغير.">Drop in a 14&quot; or 15.6&quot; laptop, charger, hardcover notebook, sunglasses, and the matching zipper pouch without losing its architectural profile.</p>
+            <button type="button" class="chapter-trigger mono-kicker" data-select-chapter="0" data-en="PLAY PACKING DEMO ↗" data-ar="شغّلي فيديو التنظيم ↗">PLAY PACKING DEMO ↗</button>
+          </article>
+
+          <article class="chapter" data-chapter="1" tabindex="0">
+            <span class="mono-kicker chapter-num">02 / 03</span>
+            <h2 class="chapter-title" data-en-html="The rear <em>thermal</em> base." data-ar-html="قاعدة <em>حرارية</em> مستقلة بالخلف.">The rear <em>thermal</em> base.</h2>
+            <p class="chapter-body" data-en="A dedicated 30 × 12 × 8 cm insulated compartment zips neatly along the back — sealing your meal container and flask away from your laptop." data-ar="قاعدة طعام حرارية مستقلة 30 × 12 × 8 سم بسوستة خلفية مخفية تفصل اللانش بوكس والمج الحراري تماماً عن اللابتوب.">A dedicated 30 × 12 × 8 cm insulated compartment zips neatly along the back — sealing your meal container and flask away from your laptop.</p>
+            <button type="button" class="chapter-trigger mono-kicker" data-select-chapter="1" data-en="PLAY THERMAL BASE ↗" data-ar="شغّلي فيديو القاعدة الحرارية ↗">PLAY THERMAL BASE ↗</button>
+          </article>
+
+          <article class="chapter" data-chapter="2" tabindex="0">
+            <span class="mono-kicker chapter-num">03 / 03</span>
+            <h2 class="chapter-title" data-en-html="Carried <em>lightly</em>." data-ar-html="شياكة <em>وخفة</em> طول اليوم.">Carried <em>lightly</em>.</h2>
+            <p class="chapter-body" data-en="Clean top handles or the included detachable shoulder strap. Water-resistant structured leather crafted in Egypt to hold up through every commute." data-ar="يد علوية مريحة أو حزام كتف قابل للفصل. جلد عملي مقاوم للماء صناعة مصرية بيحافظ على وقفته من الصبح لليل.">Clean top handles or the included detachable shoulder strap. Water-resistant structured leather crafted in Egypt to hold up through every commute.</p>
+            <button type="button" class="chapter-trigger mono-kicker" data-select-chapter="2" data-en="PLAY CARRY SCALE ↗" data-ar="شغّلي فيديو المقاس ↗">PLAY CARRY SCALE ↗</button>
+          </article>
+        </div>
+
+        <div class="cinema-sticky-col">
+          <div class="cinema-monolith liquid-glass">
+            <video class="cinema-vid is-active" data-chapter-vid="0" src="./assets/media/voyen-reel-packing-demo.mp4" poster="./assets/media/voyen-workday.jpg" autoplay muted loop playsinline preload="metadata" data-ms-autoplay></video>
+            <video class="cinema-vid" data-chapter-vid="1" src="./assets/media/voyen-reel-lunch-base.mp4" poster="./assets/media/voyen-lunch-base.jpg" muted loop playsinline preload="metadata" data-ms-autoplay></video>
+            <video class="cinema-vid" data-chapter-vid="2" src="./assets/media/voyen-reel-carry-scale.mp4" poster="./assets/media/voyen-hero-mobile.jpg" muted loop playsinline preload="metadata" data-ms-autoplay></video>
+
+            <div class="cinema-hud">
+              <div class="cinema-tabs" role="tablist" aria-label="Video chapters">
+                <button type="button" class="cinema-tab is-active" data-select-chapter="0" aria-selected="true">01</button>
+                <button type="button" class="cinema-tab" data-select-chapter="1" aria-selected="false">02</button>
+                <button type="button" class="cinema-tab" data-select-chapter="2" aria-selected="false">03</button>
+              </div>
+              <button type="button" class="cinema-pause liquid-glass" id="cinema-pause-btn" aria-label="Pause or play video" data-en="PAUSE" data-ar="إيقاف">PAUSE</button>
+            </div>
+            <div class="cinema-progress"><span id="cinema-progress-bar"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · WARM TRAVERTINE SHEET TRANSITION (border-radius 44px top · zero boxes) -->
+    <div class="travertine-sheet">
+
+      <!-- Editorial Asymmetric Collection Lookbook -->
+      <section class="collection-sec" id="collection" aria-label="Voyen collection">
+        <div class="shell-wide">
+          <div class="sec-header" data-reveal>
+            <div>
+              <p class="mono-kicker section-idx-dark">[ 04 ] <span data-en="THE COLLECTION · WORK &amp; TRAVEL" data-ar="المجموعة · للشغل والسفر">THE COLLECTION · WORK &amp; TRAVEL</span></p>
+              <h2 class="sheet-h2" data-en-html="Fewer pieces, <em>carried daily</em>." data-ar-html="قطع مدروسة <em>لكل يوم</em>.">Fewer pieces, <em>carried daily</em>.</h2>
+            </div>
+            <p class="sec-note" data-en="Visible stock truth: sold-out shades remain on display so you can reserve a restock alert before the next Cairo batch." data-ar="شفافية كاملة في المخزون: الألوان المنتهية تظل ظاهرة لتسجلي تنبيه التوفر قبل الدفعة القادمة.">Visible stock truth: sold-out shades remain on display so you can reserve a restock alert before the next Cairo batch.</p>
+          </div>
+
+          <div class="editorial-grid">
+            <!-- Span 7: Hero Burgundy 15.6" -->
+            <article class="ed-item ed-span-7" data-reveal>
+              <div class="ed-media ed-media--wide">
+                <img src="./assets/media/voyen-hero-desktop.jpg" alt="Voyen Work Bag 15.6 inch in Burgundy on travertine" width="1600" height="900" loading="lazy" style="object-position:center 38%;">
+              </div>
+              <div class="ed-meta">
+                <div>
+                  <span class="ed-status is-in" data-en="IN STOCK · 15.6&quot; &amp; 14&quot;" data-ar="متوفر · 15.6 و 14 بوصة">IN STOCK · 15.6&quot; &amp; 14&quot;</span>
+                  <h3 data-en="Work Bag 15.6&quot; — Burgundy" data-ar="شنطة العمل 15.6 بوصة — برغندي">Work Bag 15.6&quot; — Burgundy</h3>
+                  <p data-en="40 × 30 × 12 cm · Fits up to 15.6&quot; laptop" data-ar="40 × 30 × 12 سم · تستوعب لابتوب حتى 15.6 بوصة">40 × 30 × 12 cm · Fits up to 15.6&quot; laptop</p>
+                </div>
+                <div class="ed-buy">
+                  <strong class="ed-price" data-en="EGP 1,700" data-ar="1,700 ج.م">EGP 1,700</strong>
+                  <button type="button" class="ed-action" data-add-sku="wb-156-burgundy" data-en="Add to Bag +" data-ar="أضيفي للسلة +">Add to Bag +</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Span 5: Dark Brown 14" Editorial -->
+            <article class="ed-item ed-span-5" data-reveal>
+              <div class="ed-media ed-media--tall">
+                <img src="./assets/media/voyen-brown-lifestyle.jpg" alt="Voyen Work Bag 14 inch in Dark Brown carried in limestone colonnade" width="900" height="1200" loading="lazy" style="object-position:center 68%;">
+              </div>
+              <div class="ed-meta">
+                <div>
+                  <span class="ed-status is-in" data-en="IN STOCK · 14&quot;" data-ar="متوفر · 14 بوصة">IN STOCK · 14&quot;</span>
+                  <h3 data-en="Work Bag 14&quot; — Dark Brown" data-ar="شنطة العمل 14 بوصة — بني غامق">Work Bag 14&quot; — Dark Brown</h3>
+                  <p data-en="35 × 25 × 12 cm · Fits up to 14&quot; laptop" data-ar="35 × 25 × 12 سم · تستوعب لابتوب حتى 14 بوصة">35 × 25 × 12 cm · Fits up to 14&quot; laptop</p>
+                </div>
+                <div class="ed-buy">
+                  <strong class="ed-price" data-en="EGP 1,700" data-ar="1,700 ج.م">EGP 1,700</strong>
+                  <button type="button" class="ed-action" data-add-sku="wb-14-brown" data-en="Add to Bag +" data-ar="أضيفي للسلة +">Add to Bag +</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Span 5: Black 14" Studio -->
+            <article class="ed-item ed-span-5" data-reveal>
+              <div class="ed-media ed-media--wide">
+                <img src="./assets/media/voyen-black-banner.jpg" alt="Voyen Work Bag 14 inch in Black leather on stone table" width="1600" height="900" loading="lazy" style="object-position:center 34%;">
+              </div>
+              <div class="ed-meta">
+                <div>
+                  <span class="ed-status is-in" data-en="IN STOCK · 14&quot; (ALSO OLIVE)" data-ar="متوفر · 14 بوصة (ومتوفر زيتوني)">IN STOCK · 14&quot; (ALSO OLIVE)</span>
+                  <h3 data-en="Work Bag 14&quot; — Black" data-ar="شنطة العمل 14 بوصة — أسود">Work Bag 14&quot; — Black</h3>
+                  <p data-en="35 × 25 × 12 cm · Structured matte grain" data-ar="35 × 25 × 12 سم · جلد عملي مقاوم للماء">35 × 25 × 12 cm · Structured matte grain</p>
+                </div>
+                <div class="ed-buy">
+                  <strong class="ed-price" data-en="EGP 1,700" data-ar="1,700 ج.م">EGP 1,700</strong>
+                  <button type="button" class="ed-action" data-add-sku="wb-14-black" data-en="Add to Bag +" data-ar="أضيفي للسلة +">Add to Bag +</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Span 7: 4-Shade Lineup & Cloud Dancer Notify -->
+            <article class="ed-item ed-span-7" data-reveal>
+              <div class="ed-media ed-media--wide">
+                <img src="./assets/media/voyen-4color-lineup.jpg" alt="Four Voyen Work Bag shades on warm stone: Black, Burgundy, Brown, and Cloud Dancer" width="1600" height="900" loading="lazy" style="object-position:center 40%;">
+              </div>
+              <div class="ed-meta">
+                <div>
+                  <span class="ed-status is-oos" data-en="SOLD OUT · RESTOCK LIST OPEN" data-ar="نفدت الكمية · قائمة الانتظار مفتوحة">SOLD OUT · RESTOCK LIST OPEN</span>
+                  <h3 data-en="Work Bag 15.6&quot; — Cloud Dancer" data-ar="شنطة العمل 15.6 بوصة — كلاود دانسر">Work Bag 15.6&quot; — Cloud Dancer</h3>
+                  <p data-en="40 × 30 × 12 cm · Reserve priority alert for the next drop" data-ar="40 × 30 × 12 سم · سجلي ليصلك إشعار فور التوفر">40 × 30 × 12 cm · Reserve priority alert for the next drop</p>
+                </div>
+                <div class="ed-buy">
+                  <strong class="ed-price" data-en="EGP 1,650" data-ar="1,650 ج.م">EGP 1,650</strong>
+                  <button type="button" class="ed-action ed-action--ghost" data-notify-sku="Work Bag 15.6&quot; — Cloud Dancer" data-en="Notify Me ↗" data-ar="أبلغيني ↗">Notify Me ↗</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Span 12 Split: Garment Duffle Travel Edition -->
+            <article class="ed-item ed-span-12 ed-feature-split" data-reveal>
+              <div class="ed-media ed-media--split">
+                <img src="./assets/media/voyen-duffle-editorial.jpg" alt="The Voyen Garment Duffle Bag in Havane leather" width="900" height="1200" loading="lazy" style="object-position:center 52%;">
+              </div>
+              <div class="ed-split-copy">
+                <span class="ed-status is-oos" data-en="TRAVEL EDITION · SOLD OUT" data-ar="إصدار السفر · نفدت الكمية">TRAVEL EDITION · SOLD OUT</span>
+                <h3 class="sheet-h3" data-en-html="The Garment <em>Duffle</em>." data-ar-html="شنطة السفر <em>والبدل</em>.">The Garment <em>Duffle</em>.</h3>
+                <p data-en="Black, Havane, and Dark Brown. Designed to carry hanging garments flat and fold cleanly into a weekender silhouette. Currently sold out — join the waitlist to hear first when the next Egyptian batch leaves production." data-ar="أسود وهافان وبني غامق. مصممة لحفظ البدل والملابس مفرودة وتُغلق كشنطة سفر أنيقة. نفدت الكمية حالياً — سجلي لتصلك رسالة فور خروج الدفعة الجديدة من المصنع.">Black, Havane, and Dark Brown. Designed to carry hanging garments flat and fold cleanly into a weekender silhouette. Currently sold out — join the waitlist to hear first when the next Egyptian batch leaves production.</p>
+                <div class="ed-split-footer">
+                  <strong class="ed-price-lg" data-en="EGP 2,299" data-ar="2,299 ج.م">EGP 2,299</strong>
+                  <button type="button" class="btn-dark" data-notify-sku="The Voyen Garment Duffle — Havane" data-en="Join Restock Waitlist ↗" data-ar="سجلي في قائمة الانتظار ↗">Join Restock Waitlist ↗</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Architectural 14" vs 15.6" Spec Sheet -->
+      <section class="specs-sec" id="specs" aria-label="Exact bag specifications">
+        <div class="shell-wide">
+          <div class="specs-top" data-reveal>
+            <div>
+              <p class="mono-kicker section-idx-dark">[ 05 ] <span data-en="VERIFIED DIMENSIONS · ZERO GUESSWORK" data-ar="مقاسات مؤكدة بدقة">VERIFIED DIMENSIONS · ZERO GUESSWORK</span></p>
+              <h2 class="sheet-h2" data-en-html="Two exact <em>proportions</em>." data-ar-html="مقاسان <em>دقيقان</em>.">Two exact <em>proportions</em>.</h2>
+            </div>
+
+            <div class="size-switcher" role="tablist" aria-label="Choose Work Bag size">
+              <button type="button" class="size-btn is-active" role="tab" aria-selected="true" data-size="14" data-en="Work Bag 14&quot;" data-ar="شنطة العمل 14 بوصة">Work Bag 14&quot;</button>
+              <button type="button" class="size-btn" role="tab" aria-selected="false" data-size="156" data-en="Work Bag 15.6&quot;" data-ar="شنطة العمل 15.6 بوصة">Work Bag 15.6&quot;</button>
+            </div>
+          </div>
+
+          <div class="specs-grid">
+            <div class="specs-table" data-reveal>
+              <div class="spec-hero-num">
+                <span id="spec-dims" class="big-serif">35 × 25 × 12</span>
+                <span class="mono-kicker" data-en="OUTER DIMENSIONS IN CM (W × H × D)" data-ar="المقاس الخارجي بالسنتيمتر (عرض × ارتفاع × عمق)">OUTER DIMENSIONS IN CM (W × H × D)</span>
+              </div>
+
+              <div class="spec-rows">
+                <div class="spec-line">
+                  <span class="mono-kicker" data-en="LAPTOP FIT" data-ar="مقاس اللابتوب">LAPTOP FIT</span>
+                  <strong id="spec-laptop">Up to 14&quot; laptops</strong>
+                </div>
+                <div class="spec-line">
+                  <span class="mono-kicker" data-en="REAR INSULATED LUNCH BASE" data-ar="القاعدة الحرارية الخلفية">REAR INSULATED LUNCH BASE</span>
+                  <strong>30 × 12 × 8 cm</strong>
+                </div>
+                <div class="spec-line">
+                  <span class="mono-kicker" data-en="AVAILABLE SHADES" data-ar="الألوان المتوفرة">AVAILABLE SHADES</span>
+                  <strong id="spec-shades">Burgundy · Black · Brown · Olive</strong>
+                </div>
+                <div class="spec-line">
+                  <span class="mono-kicker" data-en="INCLUDED KIT" data-ar="المحتويات المرفقة">INCLUDED KIT</span>
+                  <strong data-en="Matching zipper pouch · Detachable shoulder strap · Cotton dust bag" data-ar="بورتفيه مطابق بسوستة · حزام كتف قابل للفصل · كيس قماش قطني">Matching zipper pouch · Detachable shoulder strap · Cotton dust bag</strong>
+                </div>
+                <div class="spec-line">
+                  <span class="mono-kicker" data-en="TOTAL DELIVERED (COD)" data-ar="الإجمالي شامل الشحن">TOTAL DELIVERED (COD)</span>
+                  <strong data-en="EGP 1,800 (EGP 1,700 bag + EGP 100 flat shipping)" data-ar="1,800 ج.م (1,700 للشنطة + 100 شحن ثابت)">EGP 1,800 (EGP 1,700 bag + EGP 100 flat shipping)</strong>
+                </div>
+              </div>
+
+              <div class="spec-cta-row">
+                <button type="button" class="btn-dark" id="spec-add-btn" data-en="Add Selected Size — EGP 1,700 +" data-ar="أضيفي المقاس للسلة — 1,700 ج.م +">Add Selected Size — EGP 1,700 +</button>
+              </div>
+            </div>
+
+            <div class="specs-media" data-reveal>
+              <img src="./assets/media/voyen-included-kit.jpg" alt="Voyen Work Bag complete kit with matching zipper pouch, shoulder strap, and cotton dust bag" width="1200" height="900" loading="lazy">
+              <p class="mono-kicker media-cap" data-en="COMPLETE UNBOXING KIT · INCLUDED AT ZERO EXTRA COST" data-ar="الطقم الكامل داخل الشنطة · مشمول بدون تكلفة إضافية">COMPLETE UNBOXING KIT · INCLUDED AT ZERO EXTRA COST</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Transparent Egypt COD & 14-Day Protection Hairline Sheet -->
+      <section class="egypt-sec" id="egypt" aria-label="Egypt delivery and exchange policy">
+        <div class="shell-wide">
+          <p class="mono-kicker section-idx-dark" data-reveal>[ 06 ] <span data-en="EGYPT DELIVERY &amp; PROTECTION" data-ar="الشحن والاستبدال في مصر">EGYPT DELIVERY &amp; PROTECTION</span></p>
+          <div class="policy-strip" data-reveal>
+            <div class="policy-col">
+              <span class="policy-big">100<em>EGP</em></span>
+              <h3 data-en="Flat nationwide shipping" data-ar="شحن ثابت لكل المحافظات">Flat nationwide shipping</h3>
+              <p data-en="2–5 working days across Egypt. Zero surprise fees at checkout." data-ar="2 إلى 5 أيام عمل لكل مصر بدون أي رسوم إضافية عند الدفع.">2–5 working days across Egypt. Zero surprise fees at checkout.</p>
+            </div>
+            <div class="policy-col">
+              <span class="policy-big">COD</span>
+              <h3 data-en="Cash on delivery" data-ar="الدفع عند الاستلام">Cash on delivery</h3>
+              <p data-en="Pay EGP 1,800 total on arrival. Open-box inspection prior to payment is not offered." data-ar="ادفعي 1,800 ج.م عند الاستلام. معاينة الشحنة قبل الدفع غير متاحة مع المندوب.">Pay EGP 1,800 total on arrival. Open-box inspection prior to payment is not offered.</p>
+            </div>
+            <div class="policy-col">
+              <span class="policy-big">14<em>d</em></span>
+              <h3 data-en="Defect return &amp; exchange" data-ar="ضمان ضد عيوب الصناعة">Defect return &amp; exchange</h3>
+              <p data-en="Doorstep courier pickup arranged directly from your address once approved." data-ar="ننسق استلام المندوب من عنوانك مباشرة بمجرد اعتماد الطلب.">Doorstep courier pickup arranged directly from your address once approved.</p>
+            </div>
+            <div class="policy-col">
+              <span class="policy-big">5<em>d</em></span>
+              <h3 data-en="Unused exchange &amp; InstaPay refund" data-ar="استبدال 5 أيام واسترداد إنستاباي">Unused exchange &amp; InstaPay refund</h3>
+              <p data-en="Exchange unused bags with pouch, strap &amp; dust bag. Refunds settle via InstaPay in 1–3 business days after warehouse receipt." data-ar="استبدال الشنطة بحالتها مع كامل الملحقات. الاسترداد عبر إنستاباي خلال 1–3 أيام عمل بعد وصولها للمخزن.">Exchange unused bags with pouch, strap &amp; dust bag. Refunds settle via InstaPay in 1–3 business days after warehouse receipt.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Monumental Architectural Wordmark Footer -->
+      <footer class="footer-monument">
+        <div class="shell-wide">
+          <div class="footer-meta-row">
+            <span class="mono-kicker" data-en="WHERE LUXURY MEETS PURPOSE &amp; FUNCTIONALITY · MADE IN EGYPT" data-ar="حيث تلتقي الفخامة بالعملية · صناعة مصرية">WHERE LUXURY MEETS PURPOSE &amp; FUNCTIONALITY · MADE IN EGYPT</span>
+            <div class="footer-links mono-kicker">
+              <a href="https://www.voyen.net/collections/work-bags" target="_blank" rel="noopener noreferrer">WWW.VOYEN.NET ↗</a>
+              <span>VOYENOFFICIAL@GMAIL.COM</span>
+            </div>
+          </div>
+          <div class="footer-wordmark" aria-hidden="true">VOYEN</div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Full-Screen Cinema Film Lightbox -->
+  <div class="overlay-sheet" id="film-modal" hidden role="dialog" aria-modal="true" aria-label="Voyen Burgundy Film">
+    <div class="overlay-backdrop" data-close-film></div>
+    <div class="film-lightbox">
+      <button type="button" class="close-circle liquid-glass" data-close-film aria-label="Close film">×</button>
+      <video id="lightbox-video" src="./assets/media/voyen-reel-lunch-base.mp4" controls playsinline preload="metadata"></video>
+    </div>
+  </div>
+
+  <!-- Priority Restock Notify Sheet -->
+  <div class="overlay-sheet" id="notify-modal" hidden role="dialog" aria-modal="true" aria-labelledby="notify-title">
+    <div class="overlay-backdrop" data-close-notify></div>
+    <div class="sheet-card">
+      <button type="button" class="close-circle close-circle--dark" data-close-notify aria-label="Close">×</button>
+      <p class="mono-kicker section-idx-dark" data-en="PRIORITY RESTOCK ALERT" data-ar="تنبيه الدفعة القادمة">PRIORITY RESTOCK ALERT</p>
+      <h3 id="notify-title" class="sheet-h3">Notify Me</h3>
+      <p id="notify-sku" class="notify-sku"></p>
+      <form id="notify-form" class="notify-form">
+        <label for="notify-input" class="mono-kicker" data-en="WHATSAPP OR EMAIL" data-ar="واتساب أو بريد إلكتروني">WHATSAPP OR EMAIL</label>
+        <input id="notify-input" type="text" required placeholder="01X XXXX XXXX / name@example.com">
+        <button type="submit" class="btn-dark" data-en="Reserve Restock Alert ↗" data-ar="سجلي للتنبيه ↗">Reserve Restock Alert ↗</button>
+      </form>
+      <p id="notify-status" class="notify-status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Minimal Slide-Over Bag Drawer -->
+  <div class="overlay-sheet overlay-sheet--end" id="bag-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="bag-heading">
+    <div class="overlay-backdrop" data-close-bag></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h3 id="bag-heading" class="sheet-h3" data-en="Your Bag" data-ar="سلة فوين">Your Bag</h3>
+        <button type="button" class="close-circle close-circle--dark" data-close-bag aria-label="Close bag">×</button>
+      </div>
+      <div class="drawer-body" id="drawer-items"></div>
+      <div class="drawer-foot">
+        <div class="sum-line"><span data-en="Subtotal" data-ar="المجموع الفرعي">Subtotal</span><strong id="bag-sub">EGP 0</strong></div>
+        <div class="sum-line"><span data-en="Flat Egypt Shipping (2–5 days)" data-ar="الشحن الثابت (2–5 أيام)">Flat Egypt Shipping (2–5 days)</span><strong id="bag-ship">EGP 0</strong></div>
+        <div class="sum-line sum-line--total"><span data-en="Total COD on Delivery" data-ar="الإجمالي عند الاستلام">Total COD on Delivery</span><strong id="bag-grand">EGP 0</strong></div>
+        <a class="btn-dark btn-full" href="https://www.voyen.net/collections/work-bags" target="_blank" rel="noopener noreferrer" data-en="Checkout on voyen.net ↗" data-ar="إتمام الطلب على voyen.net ↗">Checkout on voyen.net ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/motion-site.js" defer="defer"></script>
+</body>
+</html>
